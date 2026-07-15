@@ -1,0 +1,16 @@
+schema_version = 1
+language = "typescript"
+extensions = ["ts", "tsx", "js", "jsx", "mjs", "cjs"]
+root_markers = ["tsconfig.json", "jsconfig.json", "package.json", ".git"]
+
+[[servers]]
+name = "typescript-language-server"
+recommended = true
+command = "typescript-language-server"
+args = ["--stdio"]
+capabilities = ["documentSymbol", "definition", "references", "callHierarchy", "implementation"]
+homepage = "https://github.com/typescript-language-server/typescript-language-server"
+notes = "Community LSP wrapper around tsserver. Requires typescript to be installed (globally or in the workspace)."
+
+[servers.install]
+default = "npm install -g typescript-language-server typescript"

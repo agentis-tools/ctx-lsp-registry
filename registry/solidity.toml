@@ -1,0 +1,16 @@
+schema_version = 1
+language = "solidity"
+extensions = ["sol"]
+root_markers = ["foundry.toml", "hardhat.config.js", "hardhat.config.ts", "truffle-config.js", ".git"]
+
+[[servers]]
+name = "nomicfoundation-solidity-language-server"
+recommended = true
+command = "nomicfoundation-solidity-language-server"
+args = ["--stdio"]
+capabilities = ["documentSymbol", "definition", "references"]
+homepage = "https://github.com/NomicFoundation/hardhat-vscode"
+notes = "Language server behind the Hardhat/Nomic Foundation VS Code extension. Works for Foundry and Hardhat projects. No call-hierarchy support."
+
+[servers.install]
+default = "npm install -g @nomicfoundation/solidity-language-server"

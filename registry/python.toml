@@ -1,0 +1,19 @@
+schema_version = 1
+language = "python"
+extensions = ["py", "pyi"]
+root_markers = ["pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", ".git"]
+
+[[servers]]
+name = "pyright"
+recommended = true
+command = "pyright-langserver"
+args = ["--stdio"]
+capabilities = ["documentSymbol", "definition", "references", "callHierarchy"]
+homepage = "https://github.com/microsoft/pyright"
+notes = "Static type checker and language server from Microsoft. basedpyright is a drop-in replacement speaking the same protocol."
+
+[servers.install]
+default = "npm install -g pyright"
+macos = "brew install pyright"
+linux = "npm install -g pyright"
+windows = "npm install -g pyright"

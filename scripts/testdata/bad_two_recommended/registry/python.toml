@@ -1,0 +1,26 @@
+schema_version = 1
+language = "python"
+extensions = ["py"]
+root_markers = [".git"]
+
+[[servers]]
+name = "a"
+recommended = true
+command = "a-server"
+args = []
+capabilities = ["documentSymbol"]
+homepage = "https://example.com/a"
+
+[servers.install]
+default = "install a"
+
+[[servers]]
+name = "b"
+recommended = true
+command = "b-server"
+args = []
+capabilities = ["documentSymbol"]
+homepage = "https://example.com/b"
+
+[servers.install]
+default = "install b"

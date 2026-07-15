@@ -1,0 +1,19 @@
+schema_version = 1
+language = "cpp"
+extensions = ["cpp", "cc", "cxx", "hpp", "hh", "hxx", "c", "h"]
+root_markers = ["compile_commands.json", "CMakeLists.txt", ".git"]
+
+[[servers]]
+name = "clangd"
+recommended = true
+command = "clangd"
+args = ["--background-index"]
+capabilities = ["documentSymbol", "definition", "references", "callHierarchy", "implementation"]
+homepage = "https://clangd.llvm.org"
+notes = "LLVM's C/C++ language server. Best results with a compile_commands.json in the project root or build directory."
+
+[servers.install]
+default = "Install clangd from your LLVM distribution"
+macos = "brew install llvm"
+linux = "apt install clangd"
+windows = "winget install LLVM.LLVM"

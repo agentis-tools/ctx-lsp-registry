@@ -1,0 +1,29 @@
+schema_version = 1
+
+[languages.python]
+recommended = "pyright"
+servers = ["pyright"]
+
+[languages.typescript]
+recommended = "typescript-language-server"
+servers = ["typescript-language-server"]
+
+[languages.go]
+recommended = "gopls"
+servers = ["gopls"]
+
+[languages.rust]
+recommended = "rust-analyzer"
+servers = ["rust-analyzer"]
+
+[languages.solidity]
+recommended = "nomicfoundation-solidity-language-server"
+servers = ["nomicfoundation-solidity-language-server"]
+
+[languages.java]
+recommended = "jdtls"
+servers = ["jdtls"]
+
+[languages.cpp]
+recommended = "clangd"
+servers = ["clangd"]

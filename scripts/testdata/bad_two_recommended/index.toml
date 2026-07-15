@@ -1,0 +1,5 @@
+schema_version = 1
+
+[languages.python]
+recommended = "a"
+servers = ["a", "b"]

@@ -1,0 +1,14 @@
+schema_version = 1
+language = "go"
+extensions = ["go"]
+root_markers = ["go.mod"]
+
+[[servers]]
+name = "gopls"
+recommended = true
+args = []
+capabilities = ["documentSymbol"]
+homepage = "https://example.com/gopls"
+
+[servers.install]
+default = "go install gopls"

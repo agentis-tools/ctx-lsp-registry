@@ -1,0 +1,17 @@
+schema_version = 1
+language = "java"
+extensions = ["java"]
+root_markers = ["pom.xml", "build.gradle", "build.gradle.kts", ".git"]
+
+[[servers]]
+name = "jdtls"
+recommended = true
+command = "jdtls"
+args = []
+capabilities = ["documentSymbol", "definition", "references", "callHierarchy", "implementation"]
+homepage = "https://github.com/eclipse-jdtls/eclipse.jdt.ls"
+notes = "Eclipse JDT language server. Requires a Java 17+ runtime. The jdtls launcher script runs on stdio by default."
+
+[servers.install]
+default = "Download from https://download.eclipse.org/jdtls/milestones/ and put the jdtls launcher on PATH"
+macos = "brew install jdtls"

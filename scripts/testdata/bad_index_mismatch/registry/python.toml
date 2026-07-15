@@ -1,0 +1,15 @@
+schema_version = 1
+language = "python"
+extensions = ["py"]
+root_markers = [".git"]
+
+[[servers]]
+name = "pyright"
+recommended = true
+command = "pyright-langserver"
+args = ["--stdio"]
+capabilities = ["documentSymbol"]
+homepage = "https://example.com/pyright"
+
+[servers.install]
+default = "npm install -g pyright"

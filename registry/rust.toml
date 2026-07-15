@@ -1,0 +1,17 @@
+schema_version = 1
+language = "rust"
+extensions = ["rs"]
+root_markers = ["Cargo.toml", ".git"]
+
+[[servers]]
+name = "rust-analyzer"
+recommended = true
+command = "rust-analyzer"
+args = []
+capabilities = ["documentSymbol", "definition", "references", "callHierarchy", "implementation"]
+homepage = "https://github.com/rust-lang/rust-analyzer"
+notes = "Official Rust language server. Runs on stdio by default."
+
+[servers.install]
+default = "rustup component add rust-analyzer"
+macos = "brew install rust-analyzer"
